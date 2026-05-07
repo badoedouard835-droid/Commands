@@ -1,4 +1,24 @@
+# Dart / Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+
+# Generated files
+generated_plugin_registrant.dart
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
 .env
-node_modules/
-dist/
-build/ 
+
+# Logs
+*.log
