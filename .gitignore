@@ -19,6 +19,17 @@ Thumbs.db
 
 # Env
 .env
+.env.*
 
 # Logs
 *.log
+
+# Sensitive Files
+*.jks
+*.keystore
+key.properties
+android/key.properties
+service-account.json
+client_secret.json
+google-services.json
+GoogleService-Info.plist
