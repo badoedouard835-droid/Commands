@@ -1,6 +1,6 @@
-# commands
+# Commands
 
-A new Flutter project.
+Application de commandes pour dévéloppeurs débutant
 
 ## Getting Started
 
